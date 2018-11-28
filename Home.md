@@ -1,0 +1,1 @@
+This mini-framework idea (I think it's neither big nor great enough to be called a full framework) came to my mind when I started doing my third or fourth backend project in NodeJS and copied my utilities, dir structure and code architecture; it was not that great but I was not being DRYish, so I refined my ideas and started working in this library.
