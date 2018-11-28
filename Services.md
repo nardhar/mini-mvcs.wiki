@@ -57,3 +57,5 @@ module.exports = (services, models) => {
   return blogService;
 };
 ```
+
+This will create a service like the first block of service code in this section
