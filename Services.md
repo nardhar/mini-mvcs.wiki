@@ -40,3 +40,20 @@ module.exports = (services, models) => {
   return blogService;
 };
 ```
+
+## CRUD Service
+
+Guess what? creating service after service made me realize I was not being DRYish (again) so I created a CRUD Service utility to keep my files at minimum:
+
+```javascript
+// services/blog.service.js
+const { crudService } = require('mini-mvcs');
+
+module.exports = (services, models) => {
+  const blogService = crudService(models.Blog);
+
+  // you can add more methods or override the default methods
+
+  return blogService;
+};
+```
